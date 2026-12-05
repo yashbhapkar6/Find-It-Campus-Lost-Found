@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Find It | Campus Lost & Found</title>
+<link rel="stylesheet" href="Index.css">
+</head>
+<body>
+<header>
+<h1>🔍 Find It</h1>
+<button type="button" id="reportBtn">+ Report Item</button>
+</header>
+<section class="hero">
+<div class="hero-content">
+<p class="tagline">YOUR CAMPUS. ONE HELPFUL COMMUNITY.</p>
+<h1>Lost Something?<br><span>Let's Find it.</span></h1>
+<p class="description">A simple campus space to report lost items, share found items and help them get back to their owners.</p>
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search lost or found items...">
+<button type="button" id="searchBtn">Search</button>
+</div>
+<div class="stats">
+<div>
+<h2 id="totalCount">6</h2>
+<p>Items listed</p>
+</div>
+<div>
+<h2 id="foundCount">3</h2>
+<p>Found items</p>
+</div>
+<div>
+<h2>1 Campus</h2>
+<p>Community</p>
+</div>
+</div>
+<p class="closing-line">Lost today, found tomorrow —<br>let's bring every item back home.</p>
+</div>
+</section>
+<section class="recent-section">
+<div class="recent-header">
+<div>
+<h2>Recently reported</h2>
+<p>Browse items shared by students.</p>
+</div>
+<button class="report-btn" id="reportBtn2">+ Report an item</button>
+</div>
+<div class="filter-buttons">
+<button class="active" data-filter="all">All items</button>
+<button data-filter="lost">Lost</button>
+<button data-filter="found">Found</button>
+</div>
+<div class="items-grid" id="itemsGrid"></div>
+<p id="noItems" class="no-items">No items found.</p>
+</section>
+<div class="modal" id="reportModal">
+<div class="modal-content">
+<span class="close-btn" id="closeReport">&times;</span>
+<h2>Report an Item</h2>
+<p>Enter the details of your lost or found item.</p>
+<form id="reportForm">
+<label>Item Name</label>
+<input type="text" id="itemName" placeholder="Enter item name" required>
+<label>Item Type</label>
+<select id="itemType" required>
+<option value="">Select item type</option>
+<option value="lost">Lost Item</option>
+<option value="found">Found Item</option>
+</select>
+<label>Location</label>
+<input type="text" id="itemLocation" placeholder="Where did you lose/find it?" required>
+<label>Description</label>
+<textarea id="itemDescription" placeholder="Enter item description" required></textarea>
+<label>Your Contact</label>
+<input type="text" id="itemContact" placeholder="Email or phone number" required>
+<label>Upload Item Photo</label>
+<input type="file" id="itemPhoto" accept="image/*">
+<div id="imagePreview"></div>
+<button type="submit" class="submit-btn">Submit Report</button>
+</form>
+</div>
+</div>
+<div class="modal" id="detailsModal">
+<div class="modal-content">
+<span class="close-btn" id="closeDetails">&times;</span>
+<h2>Item Details</h2>
+<div id="detailsContent"></div>
+</div>
+</div>
+<footer class="Footer">
+<h3>Your lost item might be closer than you think.</h3>
+<h4>Your Campus. One Helpful Community.</h4>
+<p>© 2026 Find It | Made for Campus Community</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
